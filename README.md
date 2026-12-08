@@ -8,7 +8,7 @@ Gimme a 2 by 10 banknote and a 6 by 6 one. Which one is harder to fit in a walle
 
 ## List of problems Boo!
 
-| Problem | My approach | Source |
+| Problem | Used approach | Source |
 | --- | --- | --- |
 | [A. Minutes Before the New Year](#a-minutes-before-the-new-year) | Counting minutes | [A.kt](solutions/A.kt) |
 | [B. Diverse Strings](#b-diverse-strings) | A 26-bit letter mask | [B.kt](solutions/B.kt) |
@@ -18,8 +18,6 @@ Gimme a 2 by 10 banknote and a 6 by 6 one. Which one is harder to fit in a walle
 | [F. Polycarp's New Job](#f-polycarps-new-job) | Two running maxima | [F.kt](solutions/F.kt) |
 | [G. Cover it!](#g-cover-it) | Even and odd BFS levels | [G.kt](solutions/G.kt) |
 | [H. N Problems During K Days](#h-n-problems-during-k-days) | Building an exact sum | [H.kt](solutions/H.kt) |
-
-Each listing is a standalone program. Expand **Full Kotlin solution** inside a problem when you're ready for the code.
 
 ## A. Minutes Before the New Year
 
