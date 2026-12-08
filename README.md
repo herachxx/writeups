@@ -1,6 +1,6 @@
 # Kotlin heroes: practice 15
 
-A walkthrough of problems A through H in Kotlin. By [herachxx](https://codeforces.com/profile/herachxx).
+A walkthrough of problems A through H in Kotlin. By [herachxx](https://codeforces.com/profile/herachxx)
 
 Gimme a 2 by 10 banknote and a 6 by 6 one. Which one is harder to fit in a wallet? Depends on the wallet. That's the detail that made F click for me. I like working through a tiny input like that before I touch the keyboard, so these are the examples I'd give a friend working through Practice 15 with me.
 
