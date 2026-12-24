@@ -4,7 +4,7 @@
 
 [Problem A](https://codeforces.com/contest/2291/problem/A) / [Standings](https://codeforces.com/contest/2291/standings) / [V31 source](solution.cpp)
 
-912.152 points. 604th out of 7,341 ranked entries in the captured standings (top 8.23%). I was aiming for 915.
+912.152 points. 604th out of 7,341 ranked entries in the captured standings (top 8.23%). I was aiming for 915 points.
 
 ![Recorded Codeforces standings](assets/standings.png)
 
