@@ -139,5 +139,3 @@ Never got to 915. Next time I'd fix the benchmarks before tweaking more coeffici
 - [V31 C++23 source](solution.cpp) (recovered from the recorded 912.152 submission).
 - [Judge results](experiments/v31-judge.csv) and [version history](experiments/version-history.csv).
 - [Problem statement](https://codeforces.com/contest/2291/problem/A), [standings](https://codeforces.com/contest/2291/standings), [captured standings count](assets/standings-count.png).
-- Build: `g++ -std=c++23 -O2 solution.cpp -o solver`. The source was syntax-checked with GCC when packaging this writeup; the original judge inputs are not included.
-- AI assistance: ChatGPT generated and revised substantial parts of the solver. The development log also records attempts to use Claude for independent review and external participant discussions. Exact external article URLs and the full Claude exchange were not recovered, so no specific algorithm is attributed to those sources here. Contest permission for AI and third-party code should be independently checked before public redistribution of the source.
