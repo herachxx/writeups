@@ -1,0 +1,16 @@
+version,environment,comparison,points_or_delta,notes
+V6,judge,absolute,910.468,reported baseline
+V7,judge,absolute,909.639,reported regression
+V8,local,vs V6,0.4842,mean aggregate delta over two runs
+V9,local,vs V6,0.708,25 fresh tests
+V9,local,vs V6,0.753,16 large tests
+V10,local,vs V9,-0.155,first run
+V10,local,vs V9,0.378,second run
+V14,local,vs 911.549 source,0.692,reported aggregate delta
+V20,local,vs reconstructed V14,0.283,46 tests
+V26,local,vs V14,0.476,25 tests
+V26,judge,absolute,911.934,reported regression
+V31,judge,absolute,912.1520110669,25 test protocol recovered
+V33,judge,compilation failure,,no score
+V36,judge,vs V31,-0.825,reported delta
+V53,judge,absolute,911.624,reported result
